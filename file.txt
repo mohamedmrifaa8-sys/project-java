@@ -1,0 +1,5 @@
+IT deanship
+HR : The name isAhmedThe email is ahmad.comthe branchName isHR
+IT : The name isMohamedThe email is MO.comthe branchName isIT
+388,mohamed,mohamedmrifaa8@gmail.com,AI
+388,mohamed,mohamedmrifaa8@gmail.com,AI
